@@ -1,3 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Notch Studio</string>
+    <string name="header_subtitle">Design your notch, your way</string>
+
+    <!-- Section headers and content mode -->
+    <string name="section_expanded_desc">%1$s section, expanded. Tap to collapse.</string>
+    <string name="section_collapsed_desc">%1$s section, collapsed. Tap to expand.</string>
+    <string name="content_mode_text">Text</string>
+    <string name="content_mode_image">Image</string>
+
+    <!-- Preview -->
+    <string name="preview_title">Live Preview</string>
+    <string name="preview_status_preview">PREVIEW ONLY</string>
+    <string name="preview_status_live">OVERLAY ACTIVE</string>
+    <string name="preview_status_hidden">HIDDEN IN LANDSCAPE</string>
+    <string name="preview_hint">Drag the pill or fine-tune below. Preview matches the overlay.</string>
+    <string name="preview_hidden_landscape">Overlay hidden in landscape</string>
+    <string name="preview_content_desc">Device screen preview with a draggable pill</string>
+    <string name="reset_position">Reset Position</string>
+
+    <!-- Precise position -->
+    <string name="label_position_px">Position (px)</string>
+    <string name="axis_x">X</string>
+    <string name="axis_y">Y</string>
+    <string name="step_minus">-1</string>
+    <string name="step_plus">+1</string>
+    <string name="unit_px">px</string>
+    <string name="cd_x_minus">Move pill 1 pixel left</string>
+    <string name="cd_x_plus">Move pill 1 pixel right</string>
+    <string name="cd_y_minus">Move pill 1 pixel up</string>
+    <string name="cd_y_plus">Move pill 1 pixel down</string>
+    <string name="cd_pos_x_input">X position in pixels</string>
+    <string name="cd_pos_y_input">Y position in pixels</string>
+    <plurals name="position_x_state">
+        <item quantity="one">X %1$d pixel</item>
+        <item quantity="other">X %1$d pixels</item>
+    </plurals>
+    <plurals name="position_y_state">
+        <item quantity="one">Y %1$d pixel</item>
+        <item quantity="other">Y %1$d pixels</item>
+    </plurals>
+
+    <!-- Content -->
+    <string name="content_title">Content</string>
+    <string name="content_hint">Type text or emoji…</string>
+    <string name="btn_launch">Launch Overlay</string>
+    <string name="btn_update">Update Overlay</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_choose_image">Choose Image</string>
+    <string name="content_status_none">Nothing applied yet. Enter text or choose an image.</string>
+    <string name="content_status_text">Showing text: \"%1$s\"</string>
+    <string name="content_status_image">Showing cropped image</string>
+    <string name="content_status_image_missing">Saved image is unavailable. Choose another image.</string>
+    <string name="msg_enter_text_or_image">Enter some text or choose an image first.</string>
+    <string name="msg_overlay_permission_required">Overlay permission is required to show the pill.</string>
+    <string name="msg_image_load_failed">The saved image could not be loaded. Choose another image.</string>
+    <string name="msg_image_too_large">This image is too large to use. Choose a smaller image.</string>
+    <string name="msg_crop_save_failed">Could not save the cropped image. Please try again.</string>
+    <string name="msg_image_unreadable">That image could not be opened. Try another one.</string>
+
+    <!-- Permission dialog -->
+    <string name="permission_dialog_title">Allow display over other apps</string>
+    <string name="permission_dialog_message">Notch Studio needs the “Display over other apps” permission to draw the pill on top of your screen. You can revoke it at any time in system settings.</string>
+    <string name="permission_dialog_open_settings">Open Settings</string>
+    <string name="permission_dialog_cancel">Cancel</string>
+
+    <!-- Appearance -->
+    <string name="appearance_title">Appearance</string>
+    <string name="label_bg_color">Notch background</string>
+    <string name="label_text_color">Text colour</string>
+    <string name="label_text_size">Text size</string>
+    <string name="text_size_value">%1$d sp</string>
+    <string name="size_title">Pill Size</string>
+    <string name="label_width">Width</string>
+    <string name="label_height">Height</string>
+    <string name="width_value">%1$d dp</string>
+    <string name="height_value">%1$d dp</string>
+    <string name="reset_size">Reset Size</string>
+    <string name="cd_width_slider">Width in density-independent pixels</string>
+    <string name="cd_height_slider">Height in density-independent pixels</string>
+    <string name="cd_text_size_slider">Text size in scaled pixels</string>
+
+    <!-- Colour swatches and custom picker -->
+    <string name="color_black">Black</string>
+    <string name="color_white">White</string>
+    <string name="color_light_grey">Light grey</string>
+    <string name="color_grey">Grey</string>
+    <string name="color_dark_grey">Dark grey</string>
+    <string name="color_red">Red</string>
+    <string name="color_bright_red">Bright red</string>
+    <string name="color_orange">Orange</string>
+    <string name="color_amber">Amber</string>
+    <string name="color_yellow">Yellow</string>
+    <string name="color_lime">Lime</string>
+    <string name="color_green">Green</string>
+    <string name="color_teal">Teal</string>
+    <string name="color_cyan">Cyan</string>
+    <string name="color_sky_blue">Sky blue</string>
+    <string name="color_blue">Blue</string>
+    <string name="color_indigo">Indigo</string>
+    <string name="color_purple">Purple</string>
+    <string name="color_pink">Pink</string>
+    <string name="color_brown">Brown</string>
+    <string name="swatch_bg_desc">%1$s background</string>
+    <string name="swatch_text_desc">%1$s text colour</string>
+    <string name="swatch_desc_selected">%1$s, selected</string>
+    <string name="selected_color_desc">Selected colour %1$s</string>
+    <string name="btn_custom_color">Custom colour…</string>
+    <string name="btn_custom_bg_color_desc">Choose custom background colour, current %1$s</string>
+    <string name="btn_custom_text_color_desc">Choose custom text colour, current %1$s</string>
+    <string name="color_picker_title_bg">Notch background colour</string>
+    <string name="color_picker_title_text">Text colour</string>
+    <string name="label_hex_color">Hex colour</string>
+    <string name="color_hex_hint">#RRGGBB</string>
+    <string name="color_hex_invalid">Enter a 6-digit hex colour, e.g. #FF7A1A</string>
+    <string name="label_hue">Hue</string>
+    <string name="label_saturation">Saturation</string>
+    <string name="label_brightness">Brightness</string>
+    <string name="cd_hue_slider">Hue</string>
+    <string name="cd_saturation_slider">Saturation</string>
+    <string name="cd_brightness_slider">Brightness</string>
+    <string name="apply">Apply</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Crop editor -->
+    <string name="crop_title">Crop Image</string>
+    <string name="crop_subtitle">Drag to position · Pinch to zoom · Drag corners in Free mode</string>
+    <string name="crop_reset">Reset</string>
+    <string name="crop_preview_label">Pill preview</string>
+    <string name="crop_cancel">Cancel</string>
+    <string name="crop_apply">Apply to Pill</string>
+    <string name="crop_loading">Preparing image…</string>
+    <string name="crop_error_load">Could not load this image. Try another one.</string>
+    <string name="crop_editor_desc">Crop area. Drag the image to reposition it and pinch to zoom.</string>
+    <string name="crop_preview_desc">Preview of the pill showing the cropped image</string>
+    <string name="ratio_3_1">3:1</string>
+    <string name="ratio_2_1">2:1</string>
+    <string name="ratio_1_1">1:1</string>
+    <string name="ratio_free">Free</string>
+    <string name="ratio_group_desc">Crop aspect ratio</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Overlay</string>
+    <string name="notification_channel_description">Keeps the floating pill visible over other apps</string>
+    <string name="notification_title">Notch Studio</string>
+    <string name="notification_text">Overlay is active</string>
+    <string name="notification_stop">Stop</string>
 </resources>
